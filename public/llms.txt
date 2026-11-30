@@ -13,3 +13,22 @@ Wickra Screener folds a serde `ScanSpec` (an ordered set of indicator/price cond
 ## Ecosystem
 - [Wickra](https://wickra.org): The core streaming-indicator library the screener is built on.
 - [Docs](https://docs.wickra.org): Documentation for the Wickra core.
+
+## Pages
+
+- [Demo](https://screener.wickra.org/demo): the indicator core running in the browser.
+- [Benchmarks](https://screener.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
+- [About](https://screener.wickra.org/about): what it is, who it is for, how it is built.
+- [Wickra Screener for Rust](https://screener.wickra.org/api/rust): install line and a first example.
+- [Wickra Screener for Python](https://screener.wickra.org/api/python): install line and a first example.
+- [Wickra Screener for Node.js](https://screener.wickra.org/api/node): install line and a first example.
+- [Wickra Screener for WebAssembly](https://screener.wickra.org/api/wasm): install line and a first example.
+- [Wickra Screener for C and C++](https://screener.wickra.org/api/c): install line and a first example.
+- [Wickra Screener for C#](https://screener.wickra.org/api/csharp): install line and a first example.
+- [Wickra Screener for Go](https://screener.wickra.org/api/go): install line and a first example.
+- [Wickra Screener for Java](https://screener.wickra.org/api/java): install line and a first example.
+- [Wickra Screener for R](https://screener.wickra.org/api/r): install line and a first example.
+
+## Ecosystem
+
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library, its documentation and all products built on it.
