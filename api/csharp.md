@@ -4,7 +4,7 @@ Idiomatic .NET over the C ABI. Construct a `Screener` from a JSON spec, then dri
 it with `Command(json) -> json`.
 
 ```bash
-dotnet add package WickraScreener
+dotnet add package Wickra.Screener
 ```
 
 ```csharp
