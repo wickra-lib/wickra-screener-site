@@ -16,7 +16,6 @@ Wickra Screener folds a serde `ScanSpec` (an ordered set of indicator/price cond
 
 ## Pages
 
-- [Demo](https://screener.wickra.org/demo): the indicator core running in the browser.
 - [Benchmarks](https://screener.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
 - [About](https://screener.wickra.org/about): what it is, who it is for, how it is built.
 - [Wickra Screener for Rust](https://screener.wickra.org/api/rust): install line and a first example.

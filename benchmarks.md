@@ -3,13 +3,7 @@ title: Benchmarks
 description: "A screener's cost is dominated by folding every symbol's history through its indicators and evaluating the condition tree at each bar. The benchmarks here measure that core…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra Screener. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra Screener benchmarks
 
 A screener's cost is dominated by folding every symbol's history through its
 indicators and evaluating the condition tree at each bar. The benchmarks here
@@ -69,5 +63,3 @@ workflow reruns this on a clean Linux runner for tracking over time.
 These figures bound the screener's own scan overhead only. End-to-end time in a
 real run also depends on loading the universe from disk or a live feed, which
 these in-process benchmarks do not capture.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-screener/blob/main/BENCHMARKS.md), measured with the commands it names.

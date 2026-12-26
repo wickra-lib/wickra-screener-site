@@ -141,8 +141,8 @@ a C ABI for C, C++, C#, Go, Java and R.
 
 ## Run it from any language
 
-Construct a `Screener` from the JSON spec, then drive it with
-`command(json) -> json`. Every binding returns the same bytes.
+`scan` takes the candles of the whole universe in one command. To follow a live market
+instead, `feed` each new bar and call `evaluate` when you want the current matches.
 
 <InstallTabs :tabs="snippetTabs" />
 
@@ -153,10 +153,8 @@ condition draws on the 495 O(1) streaming indicators the backtest registry
 resolves from [`wickra-core`](https://github.com/wickra-lib/wickra), so a screen sees exactly
 the same numbers a backtest or a live chart would.
 
-The core itself ships more indicators than the registry carries: the registry
-takes every indicator a strategy can read as a number on each bar, and leaves
-out the few whose output is a table or optional (time-of-day profiles, the
-footprint, Ichimoku, Williams fractals), which `wickra-core` serves directly.
+A condition cannot name every core indicator —
+[why the registry leaves them out](https://backtest.wickra.org/#what-the-indicator-registry-carries).
 
-> Wickra Screener is a software library, not a trading system, and comes with no
-> warranty — use at your own risk.
+> A symbol on the list met a rule you wrote; whether the rule is worth anything is another matter.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.
