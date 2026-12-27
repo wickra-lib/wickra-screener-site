@@ -8,18 +8,22 @@ dotnet add package Wickra.Screener
 ```
 
 ```csharp
-using WickraScreener;
+using Wickra.Screener;
 
 var spec = """
 {"universe":["AAA","BBB"],
  "condition":{"type":"cmp",
-   "left":{"kind":"indicator","name":"Rsi","params":[14]},
-   "op":"lt","right":{"kind":"const","value":30.0}}}
+   "left":{"kind":"price","field":"close"},
+   "op":"gt","right":{"kind":"const","value":10.0}}}
 """;
 
 using var screener = new Screener(spec);
-var response = screener.Command("""{"cmd":"scan","data":{ }}""");
-Console.WriteLine(response);
+var response = screener.Command("""
+{"cmd":"scan","data":{
+  "AAA":[{"time":1,"open":5,"high":5,"low":5,"close":5,"volume":1}],
+  "BBB":[{"time":1,"open":15,"high":15,"low":15,"close":15,"volume":1}]}}
+""");
+Console.WriteLine(response); // BBB matches
 ```
 
 Targets .NET 8.

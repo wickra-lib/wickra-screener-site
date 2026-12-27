@@ -48,7 +48,7 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-screener' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-screener' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-screener' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-screener-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-screener-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-screener/releases' },
   { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Screener' },
