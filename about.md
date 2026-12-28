@@ -9,8 +9,7 @@ languages and returns byte-for-byte identical results.
 
 - **The screen is data.** A serde `ScanSpec` — a `universe`, a `condition` tree of
   indicator / price / constant expressions combined with `all` / `any` / `not`, and
-  an optional `rank` and `limit`. Because it is data, it crosses the C ABI and WASM
-  unchanged.
+  an optional `rank` and `limit`.
 - **495 indicators.** Any condition can reference any of them by name (`Rsi`,
   `Ema`, `Macd`, `BollingerBands`, …), evaluated at the latest bar.
 - **Parallel and deterministic.** The universe is folded in parallel with rayon, or
@@ -29,12 +28,13 @@ screen itself is portable JSON, so the same rule set runs anywhere.
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved, free
-for any use including commercial. Source, issues and releases on
-[GitHub](https://github.com/wickra-lib/wickra-screener).
+The condition-tree core and the CLI that scans a folder of CSV candles are in
+[wickra-lib/wickra-screener](https://github.com/wickra-lib/wickra-screener). License:
+[MIT](https://github.com/wickra-lib/wickra-screener/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-screener/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra Screener is a software library, **not** a trading system, and is provided
-**as-is with no warranty**. It surfaces conditions over market data; it does not
-give financial advice. Use it at your own risk.
+A match says a symbol met your condition at its latest bar. It is a list to look at, not
+a list to buy.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

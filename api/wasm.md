@@ -5,13 +5,12 @@ A `wasm-bindgen` build for the browser and other WebAssembly runtimes. The same
 sequential path that produces byte-identical output to the parallel scan.
 
 ```bash
-npm install wickra-screener-wasm
+npm install wickra-screener-wasm    # a build for bundlers, ready on import
+# without a bundler, from the repository: wasm-pack build bindings/wasm --target web
 ```
 
 ```javascript
-import init, { Screener } from 'wickra-screener-wasm'
-
-await init()
+import { Screener } from 'wickra-screener-wasm'
 
 const spec = JSON.stringify({
   universe: ['AAA', 'BBB'],

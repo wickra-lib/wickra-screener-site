@@ -4,12 +4,14 @@ title: Wickra Screener — scan thousands of symbols, one condition tree
 titleTemplate: false
 
 hero:
-  name: "Wickra Screener"
+  name: "Wickra Screener "
   text: "Scan thousands. One condition tree."
   tagline: "Parallel multi-symbol screening over 495 streaming indicators. A screen is a JSON condition tree — data, not code — deterministic and byte-identical across ten languages."
   image:
     src: /wickra-mark.svg
     alt: Wickra Screener
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
@@ -46,10 +48,10 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-screener' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-screener' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-screener' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-screener-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-screener-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-screener/releases' },
-  { label: 'C#',     lang: 'bash', code: 'dotnet add package WickraScreener' },
+  { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Screener' },
   { label: 'Go',     lang: 'bash', code: 'go get github.com/wickra-lib/wickra-screener-go' },
   { label: 'Java',   lang: 'xml',  code: '<!-- Maven Central -->\n<dependency>\n  <groupId>org.wickra</groupId>\n  <artifactId>wickra-screener</artifactId>\n  <version>0.3.4</version>\n</dependency>' },
   { label: 'R',      lang: 'r',    code: 'install.packages("wickrascreener", repos = "https://wickra-lib.r-universe.dev")' },
@@ -139,8 +141,8 @@ a C ABI for C, C++, C#, Go, Java and R.
 
 ## Run it from any language
 
-Construct a `Screener` from the JSON spec, then drive it with
-`command(json) -> json`. Every binding returns the same bytes.
+`scan` takes the candles of the whole universe in one command. To follow a live market
+instead, `feed` each new bar and call `evaluate` when you want the current matches.
 
 <InstallTabs :tabs="snippetTabs" />
 
@@ -151,5 +153,8 @@ condition draws on the 495 O(1) streaming indicators the backtest registry
 resolves from [`wickra-core`](https://github.com/wickra-lib/wickra), so a screen sees exactly
 the same numbers a backtest or a live chart would.
 
-> Wickra Screener is a software library, not a trading system, and comes with no
-> warranty — use at your own risk.
+A condition cannot name every core indicator —
+[why the registry leaves them out](https://backtest.wickra.org/#what-the-indicator-registry-carries).
+
+> A symbol on the list met a rule you wrote; whether the rule is worth anything is another matter.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

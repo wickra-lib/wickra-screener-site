@@ -4,19 +4,19 @@ The native crate. Fold a `ScanSpec` over a universe with `scan_batch`, or drive 
 `Screener` handle with the JSON command protocol every other binding uses.
 
 ```bash
-cargo add wickra-screener
+cargo add wickra-screener-core
 ```
 
 ```rust
-use screener_core::{scan_batch, Candle, ScanSpec};
 use std::collections::BTreeMap;
+use wickra_screener_core::{scan_batch, ScanSpec, SymbolInput};
 
 let spec = ScanSpec::from_json(SPEC).expect("valid spec");
 
-let mut data: BTreeMap<String, Vec<Candle>> = BTreeMap::new();
-// ... fill `data` with each symbol's candle history ...
+let mut data: BTreeMap<String, SymbolInput> = BTreeMap::new();
+// ... fill `data`: a symbol's `Vec<Candle>` becomes its input with `.into()` ...
 
-let report = scan_batch(&data, &spec).expect("scan");
+let report = scan_batch(data, &spec).expect("scan");
 for m in &report.matches {
     println!("matched: {}", m.symbol);
 }
